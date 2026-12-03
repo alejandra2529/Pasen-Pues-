@@ -33,6 +33,6 @@ h2{font:700 21px/1.15 "Bricolage Grotesque",sans-serif;margin:0}
 #bar a{display:flex;justify-content:space-between;max-width:560px;margin:0 auto;background:var(--green);color:#fff;text-decoration:none;font-weight:700;padding:14px 22px;border-radius:999px}
 .side{display:none}
 @media(min-width:1180px){
-.side{display:block;position:fixed;top:50%;transform:translateY(-50%);z-index:6;pointer-events:none;width:auto;height:auto;max-width:min(220px,calc((100vw - 980px)/2 - 48px));max-height:34vh}
+.side{display:block;position:fixed;top:50%;transform:translateY(-50%);z-index:6;pointer-events:none;width:auto;height:auto;max-width:min(220px,calc((100vw - 980px)/2 - 48px));max-height:34vh;mix-blend-mode:multiply}
 .side.l{left:24px}.side.r{right:24px}
 }
