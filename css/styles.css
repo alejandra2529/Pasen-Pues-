@@ -1,12 +1,13 @@
-:root{--bg:#FBF9F4;--card:#fff;--ink:#1d2a22;--mute:#5d6b62;--green:#1F4A33;--gold:#F0B429;--line:#e6e1d4;--on-green:#fff;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#121a15;--card:#1b261f;--ink:#f1efe6;--mute:#a4b1a8;--green:#2d6b4a;--line:#2c3a31}}
-:root[data-theme="dark"]{--bg:#121a15;--card:#1b261f;--ink:#f1efe6;--mute:#a4b1a8;--green:#2d6b4a;--line:#2c3a31}
+:root{--bg:#FBF9F4;--card:#fff;--ink:#1d2a22;--mute:#5d6b62;--green:#4A2012;--gold:#FF9A2E;--line:#e6e1d4;--on-green:#fff;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1b1410;--card:#271d17;--ink:#f3ece4;--mute:#b5a79b;--green:#7a3b1f;--line:#3a2c24}}
+:root[data-theme="dark"]{--bg:#1b1410;--card:#271d17;--ink:#f3ece4;--mute:#b5a79b;--green:#7a3b1f;--line:#3a2c24}
 html{scroll-padding-top:env(safe-area-inset-top,0px)}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.5 "DM Sans",system-ui,sans-serif;padding-bottom:110px}
-header{background:var(--green);color:var(--on-green);padding:34px 20px 26px;text-align:center}
-h1{font:800 clamp(34px,8vw,52px)/1 "Bricolage Grotesque",sans-serif;margin:0 0 8px;color:var(--gold)}
-header p{margin:0 auto;max-width:34ch;opacity:.92}
+header{background:#f7f7f7;color:#4A2012;padding:20px 20px 16px;text-align:center;border-bottom:1px solid #e6e1d4}
+header img{width:min(320px,78%);height:auto;display:block;margin:0 auto 8px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+header p{margin:0 auto;max-width:34ch;color:#4A2012}
 nav{display:flex;gap:8px;justify-content:center;padding:16px;position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);z-index:5;border-bottom:1px solid var(--line)}
 nav button{font:500 15px "DM Sans";padding:8px 16px;border-radius:999px;border:1.5px solid var(--green);background:none;color:var(--ink);cursor:pointer}
 nav button[aria-pressed=true]{background:var(--green);color:#fff}
