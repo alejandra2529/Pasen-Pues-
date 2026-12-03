@@ -6,10 +6,11 @@ html{scroll-padding-top:env(safe-area-inset-top,0px)}
 img{max-width:100%}
 html,body{overflow-x:hidden}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.5 "DM Sans",system-ui,sans-serif;padding-bottom:110px}
-header{background:#f7f7f7;color:#4A2012;padding:20px 20px 24px;text-align:center;border-bottom:1px solid #e6e1d4}
+header{background:#f7f7f7;color:#4A2012;padding:20px 20px 20px;text-align:center;border-bottom:1px solid #e6e1d4}
 header img{width:min(320px,78%);height:auto;display:block;margin:0 auto 8px}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
-header p{margin:0 auto;max-width:40ch;color:#4A2012;line-height:1.7}
+header p{margin:0 auto;max-width:40ch;color:#4A2012}
+.menu-title{font:800 28px/1.1 "Bricolage Grotesque",sans-serif;text-align:center;color:var(--ink);margin:0;padding:26px 16px 0}
 nav{display:flex;gap:8px;justify-content:center;padding:16px;position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);z-index:5;border-bottom:1px solid var(--line)}
 nav button{font:500 15px "DM Sans";padding:8px 16px;border-radius:999px;border:1.5px solid var(--green);background:none;color:var(--ink);cursor:pointer}
 nav button[aria-pressed=true]{background:var(--green);color:#fff}
