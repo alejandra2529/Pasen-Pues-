@@ -11,7 +11,7 @@ header img{width:min(320px,78%);height:auto;display:block;margin:0 auto 8px}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 header p{margin:0 auto;max-width:40ch;color:#4A2012}
 .menu-title{font:800 28px/1.1 "Bricolage Grotesque",sans-serif;text-align:center;color:var(--ink);margin:0;padding:26px 16px 0}
-nav{display:flex;gap:8px;justify-content:center;padding:16px;position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);z-index:5;border-bottom:1px solid var(--line)}
+nav{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;padding:16px;position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);z-index:5;border-bottom:1px solid var(--line)}
 nav button{font:500 15px "DM Sans";padding:8px 16px;border-radius:999px;border:1.5px solid var(--green);background:none;color:var(--ink);cursor:pointer}
 nav button[aria-pressed=true]{background:var(--green);color:#fff}
 button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
@@ -36,3 +36,4 @@ h2{font:700 21px/1.15 "Bricolage Grotesque",sans-serif;margin:0}
 .side{display:block;position:fixed;top:50%;transform:translateY(-50%);z-index:6;pointer-events:none;width:auto;height:auto;max-width:min(220px,calc((100vw - 980px)/2 - 48px));max-height:34vh;mix-blend-mode:multiply}
 .side.l{left:24px}.side.r{right:24px}
 }
+@media(max-width:480px){nav{gap:6px;padding:12px 8px}nav button{padding:7px 12px;font-size:14px}}
